@@ -1,0 +1,29 @@
+{
+	"compilerOptions": {
+        "target": "esnext",
+        "module": "esnext",
+        "moduleResolution": "node10",
+        
+        "allowSyntheticDefaultImports": true,
+		"downlevelIteration": true,
+        "resolveJsonModule": true,
+        "experimentalDecorators": true,
+        "forceConsistentCasingInFileNames": true,
+        "moduleDetection": "force",
+        "isolatedModules": true,
+		"strict": true,
+		"lib": [
+			"ESNext",
+			"DOM"
+		],
+        "skipLibCheck": true,
+		"esModuleInterop": true,
+
+        "rootDir": "src",
+		"outDir": "dist",
+		"baseUrl": "src",
+		"tsBuildInfoFile": "dist/tsconfig.tsbuildinfo",
+        "declaration": true
+	},
+	"include": ["src/**/*", "main.d.ts"]
+}
