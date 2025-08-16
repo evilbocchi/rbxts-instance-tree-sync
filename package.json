@@ -9,7 +9,8 @@
         "rbxts-instance-tree-sync": "index.js"
     },
     "scripts": {
-        "test": "vitest run"
+        "plugin": "npx rojo build --plugin rbxtsits.rbxm",
+        "try": "npx rbxtsits --o"
     },
     "repository": {
         "type": "git",
@@ -41,10 +42,13 @@
     },
     "dependencies": {
         "@octokit/rest": "^22.0.0",
+        "@rbxts/types": "^1.0.876",
         "chokidar": "^4.0.3",
         "express": "^5.1.0",
         "mime": "^2.6.0",
+        "rojo": "^1.0.2",
         "signale": "^1.4.0",
+        "typescript": "^5.9.2",
         "undici": "^6.21.3"
     }
 }
