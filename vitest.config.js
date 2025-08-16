@@ -8,6 +8,6 @@ export default defineConfig({
             provider: 'v8',
             reporter: ['text', 'html'],
         },
-        include: ['test/**/*.ts'],
+        include: ['test/**/*.js'],
     },
 });
